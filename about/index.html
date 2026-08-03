@@ -295,26 +295,33 @@
 
     <!-- الروابط الرئيسية (شاشات كبيرة) -->
     <div class="hidden lg:flex items-center gap-6 xl:gap-8 text-dark font-semibold">
-      <a href="../index.html" class="hover:text-primary transition-all duration-300 text-sm xl:text-base relative group">
+      <a href="/" class="hover:text-primary transition-all duration-300 text-sm xl:text-base relative group">
         الرئيسية
         <span class="absolute -bottom-1 right-0 w-0 h-0.5 bg-primary group-hover:w-full transition-all duration-300"></span>
       </a>
-      <a href="#" class="hover:text-primary transition-all duration-300 text-sm xl:text-base relative group">
+      <a href="/about/" class="hover:text-primary transition-all duration-300 text-sm xl:text-base relative group text-primary">
         من نحن
-        <span class="absolute -bottom-1 right-0 w-0 h-0.5 bg-primary group-hover:w-full transition-all duration-300"></span>
-      </a>
-      <a href="../services/" class="hover:text-primary transition-all duration-300 text-sm xl:text-base relative group">
-        الخدمات
-        <span class="absolute -bottom-1 right-0 w-0 h-0.5 bg-primary group-hover:w-full transition-all duration-300"></span>
-      </a>
-      <a href="#" class="hover:text-primary transition-all duration-300 text-sm xl:text-base relative group">
-        المناطق
-        <span class="absolute -bottom-1 right-0 w-0 h-0.5 bg-primary group-hover:w-full transition-all duration-300"></span>
+        <span class="absolute -bottom-1 right-0 w-full h-0.5 bg-primary"></span>
       </a>
       
-     
-      <a href="#" class="hover:text-primary transition-all duration-300 text-sm xl:text-base relative group">
-        تواصل
+      <!-- القائمة المنسدلة للخدمات -->
+      <div class="relative group">
+        <button class="hover:text-primary transition-all duration-300 text-sm xl:text-base relative flex items-center gap-1 font-semibold focus:outline-none">
+          الخدمات <span class="text-xs">▼</span>
+        </button>
+        <div class="absolute right-0 mt-2 w-56 bg-white rounded-xl shadow-xl border border-gray-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50 py-2">
+          <a href="/ac-cleaning-and-washing-in-jeddah/" class="block px-4 py-2 text-sm text-dark hover:bg-primary/5 hover:text-primary transition">تنظيف وغسيل المكيفات</a>
+          <a href="/ac-removal-installation-jeddah/" class="block px-4 py-2 text-sm text-dark hover:bg-primary/5 hover:text-primary transition border-t border-gray-50">فك وتركيب المكيفات</a>
+          <a href="/ac-maintenance-repair-jeddah/" class="block px-4 py-2 text-sm text-dark hover:bg-primary/5 hover:text-primary transition border-t border-gray-50">صيانة وإصلاح المكيفات</a>
+        </div>
+      </div>
+
+      <a href="/blog/" class="hover:text-primary transition-all duration-300 text-sm xl:text-base relative group">
+        المدونة
+        <span class="absolute -bottom-1 right-0 w-0 h-0.5 bg-primary group-hover:w-full transition-all duration-300"></span>
+      </a>
+      <a href="/contact/" class="hover:text-primary transition-all duration-300 text-sm xl:text-base relative group">
+        تواصل معنا
         <span class="absolute -bottom-1 right-0 w-0 h-0.5 bg-primary group-hover:w-full transition-all duration-300"></span>
       </a>
     </div>
@@ -329,7 +336,7 @@
       </a>
       
       <!-- زر واتساب (يظهر فقط على الشاشات المتوسطة والكبيرة) -->
-      <a href="https://wa.me/966562464531" target="_blank" 
+      <a href="https://wa.me/966548516610" target="_blank" 
          class="hidden md:flex bg-success text-white px-4 py-2 rounded-full text-sm font-bold hover:bg-green-600 transition-all duration-300 shadow-lg shadow-success/30 hover:shadow-xl hover:shadow-success/40 hover:-translate-y-0.5 items-center gap-1">
         <span>💬</span> واتساب
       </a>
@@ -345,22 +352,26 @@
   <div id="mobileMenu" class="lg:hidden hidden mt-4 bg-white/95 backdrop-blur-xl rounded-2xl p-4 shadow-2xl border border-white/20">
     <div class="flex flex-col gap-1">
       <!-- روابط القائمة -->
-      <a href="../about/" class="flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-primary/5 transition-all duration-300 text-dark font-semibold hover:text-primary hover:translate-x-1">
+      <a href="/" class="flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-primary/5 transition-all duration-300 text-dark font-semibold hover:text-primary hover:translate-x-1">
         <span class="text-primary">🏠</span> الرئيسية
       </a>
-      <a href="#" class="flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-primary/5 transition-all duration-300 text-dark font-semibold hover:text-primary hover:translate-x-1">
+      <a href="/about/" class="flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-primary/5 transition-all duration-300 text-dark font-semibold hover:text-primary hover:translate-x-1 bg-primary/5">
         <span class="text-primary">👤</span> من نحن
       </a>
-      <a href="../services/" class="flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-primary/5 transition-all duration-300 text-dark font-semibold hover:text-primary hover:translate-x-1">
-        <span class="text-primary">🔧</span> الخدمات
+      <a href="/ac-cleaning-and-washing-in-jeddah/" class="flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-primary/5 transition-all duration-300 text-dark font-semibold hover:text-primary hover:translate-x-1">
+        <span class="text-primary">🧹</span> تنظيف وغسيل المكيفات
       </a>
-      <a href="#" class="flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-primary/5 transition-all duration-300 text-dark font-semibold hover:text-primary hover:translate-x-1">
-        <span class="text-primary">📍</span> المناطق
+      <a href="/ac-removal-installation-jeddah/" class="flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-primary/5 transition-all duration-300 text-dark font-semibold hover:text-primary hover:translate-x-1">
+        <span class="text-primary">🔧</span> فك وتركيب المكيفات
       </a>
-      
-      
-      <a href="#" class="flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-primary/5 transition-all duration-300 text-dark font-semibold hover:text-primary hover:translate-x-1">
-        <span class="text-primary">📞</span> تواصل
+      <a href="/ac-maintenance-repair-jeddah/" class="flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-primary/5 transition-all duration-300 text-dark font-semibold hover:text-primary hover:translate-x-1">
+        <span class="text-primary">🛠️</span> صيانة وإصلاح المكيفات
+      </a>
+      <a href="/blog/" class="flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-primary/5 transition-all duration-300 text-dark font-semibold hover:text-primary hover:translate-x-1">
+        <span class="text-primary">📝</span> المدونة
+      </a>
+      <a href="/contact/" class="flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-primary/5 transition-all duration-300 text-dark font-semibold hover:text-primary hover:translate-x-1">
+        <span class="text-primary">📞</span> تواصل معنا
       </a>
       
       <!-- أزرار الاتصال والواتساب داخل القائمة المنسدلة -->
@@ -369,7 +380,7 @@
            class="bg-primary text-white text-center px-4 py-3 rounded-xl text-sm font-bold hover:bg-secondary transition-all duration-300 shadow-lg shadow-primary/30 flex items-center justify-center gap-2">
           <span>📞</span> اتصل
         </a>
-        <a href="https://wa.me/966562464531" target="_blank" 
+        <a href="https://wa.me/966548516610" target="_blank" 
            class="bg-success text-white text-center px-4 py-3 rounded-xl text-sm font-bold hover:bg-green-600 transition-all duration-300 shadow-lg shadow-success/30 flex items-center justify-center gap-2">
           <span>💬</span> واتساب
         </a>
@@ -497,6 +508,13 @@
 
     <!-- المحتوى الرئيسي في المنتصف -->
     <div class="max-w-4xl mx-auto px-6 relative z-10">
+        <!-- Breadcrumbs -->
+        <nav class="flex items-center justify-center gap-2 text-sm text-gray-500 mb-6 bg-white/50 backdrop-blur-sm py-2 px-4 rounded-full border border-gray-200/30 inline-flex" aria-label="Breadcrumb">
+          <a href="/" class="hover:text-primary transition">الرئيسية</a>
+          <span>/</span>
+          <span class="text-gray-800 font-semibold">من نحن</span>
+        </nav>
+        
         <!-- شارة صغيرة -->
         <div class="inline-flex items-center gap-2 bg-[#0f1828]/10 px-5 py-2 rounded-full text-sm font-bold text-[#0f1828] backdrop-blur-sm border border-[#0f1828]/10 mb-6">
             <span>🏆</span> خبرة 15 سنة في جدة
@@ -506,12 +524,12 @@
         <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight mb-6">
             شركة
             <span class="text-[#f59e0b] relative">
-                فك وتركيب المكيفات
+                توب كوول للمكيفات
                 <svg class="absolute -bottom-2 left-0 w-full h-2 text-[#f59e0b]/30" viewBox="0 0 300 12" fill="currentColor">
                     <path d="M10,10 Q75,0 150,10 T290,10" stroke="currentColor" stroke-width="3" fill="none" />
                 </svg>
             </span>
-            <br>بجدة
+            <br>من نحن
         </h1>
 
         <!-- الوصف -->
@@ -1987,22 +2005,22 @@
             <span class="absolute -bottom-1 right-0 w-8 h-0.5 bg-primary rounded-full"></span>
           </h4>
           <ul class="space-y-2.5">
-            <li><a href="#"
+            <li><a href="/ac-removal-installation-jeddah/"
                 class="text-gray-400 hover:text-warning transition-all duration-300 text-sm flex items-center gap-2 hover:translate-x-1"><span
                   class="text-warning">◄</span> تركيب مكيفات</a></li>
-            <li><a href="#"
+            <li><a href="/ac-removal-installation-jeddah/"
                 class="text-gray-400 hover:text-warning transition-all duration-300 text-sm flex items-center gap-2 hover:translate-x-1"><span
                   class="text-warning">◄</span> فك وتركيب</a></li>
-            <li><a href="#"
+            <li><a href="/ac-cleaning-and-washing-in-jeddah/"
                 class="text-gray-400 hover:text-warning transition-all duration-300 text-sm flex items-center gap-2 hover:translate-x-1"><span
                   class="text-warning">◄</span> تنظيف وغسيل</a></li>
-            <li><a href="#"
+            <li><a href="/ac-maintenance-repair-jeddah/"
                 class="text-gray-400 hover:text-warning transition-all duration-300 text-sm flex items-center gap-2 hover:translate-x-1"><span
                   class="text-warning">◄</span> صيانة وإصلاح</a></li>
-            <li><a href="#"
+            <li><a href="/ac-maintenance-repair-jeddah/"
                 class="text-gray-400 hover:text-warning transition-all duration-300 text-sm flex items-center gap-2 hover:translate-x-1"><span
                   class="text-warning">◄</span> شحن فريون</a></li>
-            <li><a href="#"
+            <li><a href="/ac-removal-installation-jeddah/"
                 class="text-gray-400 hover:text-warning transition-all duration-300 text-sm flex items-center gap-2 hover:translate-x-1"><span
                   class="text-warning">◄</span> تمديد نحاس</a></li>
           </ul>
@@ -2043,24 +2061,18 @@
             <span class="absolute -bottom-1 right-0 w-8 h-0.5 bg-warning rounded-full"></span>
           </h4>
           <ul class="space-y-2.5">
-            <li><a href="#home"
+            <li><a href="/#home"
                 class="text-gray-400 hover:text-warning transition-all duration-300 text-sm flex items-center gap-2 hover:translate-x-1"><span
                   class="text-warning">◄</span> الرئيسية</a></li>
-            <li><a href="#about"
+            <li><a href="/about/"
                 class="text-gray-400 hover:text-warning transition-all duration-300 text-sm flex items-center gap-2 hover:translate-x-1"><span
                   class="text-warning">◄</span> من نحن</a></li>
-            <li><a href="#services"
+            <li><a href="/blog/"
                 class="text-gray-400 hover:text-warning transition-all duration-300 text-sm flex items-center gap-2 hover:translate-x-1"><span
-                  class="text-warning">◄</span> الخدمات</a></li>
-            <li><a href="#areas"
+                  class="text-warning">◄</span> المدونة</a></li>
+            <li><a href="/contact/"
                 class="text-gray-400 hover:text-warning transition-all duration-300 text-sm flex items-center gap-2 hover:translate-x-1"><span
-                  class="text-warning">◄</span> المناطق</a></li>
-            <li><a href="#gallery"
-                class="text-gray-400 hover:text-warning transition-all duration-300 text-sm flex items-center gap-2 hover:translate-x-1"><span
-                  class="text-warning">◄</span> المعرض</a></li>
-            <li><a href="#faq"
-                class="text-gray-400 hover:text-warning transition-all duration-300 text-sm flex items-center gap-2 hover:translate-x-1"><span
-                  class="text-warning">◄</span> الأسئلة الشائعة</a></li>
+                  class="text-warning">◄</span> اتصل بنا</a></li>
           </ul>
         </div>
 
@@ -2075,24 +2087,23 @@
               <span class="text-2xl text-primary group-hover:scale-110 transition-transform">📞</span>
               <div>
                 <p class="text-xs text-gray-500">الهاتف</p>
-                <a href="tel:0548516610" class="text-gray-300 hover:text-warning transition text-sm font-medium">050
-                  123 4567</a>
+                <a href="tel:0548516610" class="text-gray-300 hover:text-warning transition text-sm font-medium">0548516610</a>
               </div>
             </div>
             <div class="flex items-start gap-3 group">
               <span class="text-2xl text-success group-hover:scale-110 transition-transform">💬</span>
               <div>
                 <p class="text-xs text-gray-500">واتساب</p>
-                <a href="https://wa.me/966562464531" target="_blank"
-                  class="text-gray-300 hover:text-success transition text-sm font-medium">050 123 4567</a>
+                <a href="https://wa.me/966548516610" target="_blank"
+                  class="text-gray-300 hover:text-success transition text-sm font-medium">0548516610</a>
               </div>
             </div>
             <div class="flex items-start gap-3 group">
               <span class="text-2xl text-secondary group-hover:scale-110 transition-transform">📧</span>
               <div>
                 <p class="text-xs text-gray-500">البريد الإلكتروني</p>
-                <a href="mailto:info@topcool.com"
-                  class="text-gray-300 hover:text-warning transition text-sm font-medium">info@topcool.com</a>
+                <a href="mailto:info@topcoolac.com"
+                  class="text-gray-300 hover:text-warning transition text-sm font-medium">info@topcoolac.com</a>
               </div>
             </div>
             <div class="flex items-start gap-3 group">

@@ -425,22 +425,36 @@
     <!-- Navbar -->
     <nav id="navbar" class="fixed top-0 w-full z-50 transition-all duration-300 py-4 bg-white shadow-md">
         <div class="container mx-auto px-4 flex items-center justify-between">
-            <div class="flex items-center space-x-reverse space-x-4">
+            <a href="/" class="flex items-center space-x-reverse space-x-4">
                 <div class="text-white p-3 rounded-lg w-16 h-16 flex items-center justify-center shadow-md rounded-full bg-primary">
-                    <img src="https://topcoolac.com/assets/img/logo.webp" class="w-full h-full" alt="توب كول للمكيفات">
+                    <img src="/assets/img/logo.webp" class="w-full h-full" alt="توب كول للمكيفات">
                 </div>
                 <div>
                     <h2 class="text-xl font-bold text-primary">توب كول للمكيفات</h2>
                     <p class="text-sm text-gray-600">فك وتركيب المكيفات بجدة</p>
                 </div>
-            </div>
+            </a>
+            
             <div class="hidden lg:flex items-center space-x-reverse space-x-8">
-                <a href="https://topcoolac.com/" class="text-black hover:text-secondary transition-colors font-medium">الرئيسية</a>
-                <a href="https://topcoolac.com/about/" class="text-black hover:text-secondary transition-colors font-medium">من نحن</a>
-                <a href="https://topcoolac.com/services/" class="text-black hover:text-secondary transition-colors font-medium">خدماتنا</a>
-                <a href="https://topcoolac.com/contact/" class="text-black hover:text-secondary transition-colors font-medium">تواصل معنا</a>
-                <a href="#" class="text-black hover:text-secondary transition-colors font-medium">المدن</a>
+                <a href="/" class="text-black hover:text-secondary transition-colors font-medium">الرئيسية</a>
+                <a href="/about/" class="text-black hover:text-secondary transition-colors font-medium">من نحن</a>
+                
+                <!-- Dropdown -->
+                <div class="relative group">
+                    <button class="text-black hover:text-secondary transition-colors font-medium flex items-center gap-1 focus:outline-none">
+                        الخدمات <span class="text-xs">▼</span>
+                    </button>
+                    <div class="absolute right-0 mt-2 w-56 bg-white rounded-xl shadow-xl border border-gray-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50 py-2">
+                        <a href="/ac-cleaning-and-washing-in-jeddah/" class="block px-4 py-2 text-sm text-dark hover:bg-primary/5 hover:text-secondary transition text-right">تنظيف وغسيل المكيفات</a>
+                        <a href="/ac-removal-installation-jeddah/" class="block px-4 py-2 text-sm text-dark hover:bg-primary/5 hover:text-secondary transition border-t border-gray-50 text-right">فك وتركيب المكيفات</a>
+                        <a href="/ac-maintenance-repair-jeddah/" class="block px-4 py-2 text-sm text-dark hover:bg-primary/5 hover:text-secondary transition border-t border-gray-50 text-right">صيانة وإصلاح المكيفات</a>
+                    </div>
+                </div>
+
+                <a href="/blog/" class="text-black hover:text-secondary transition-colors font-medium">المدونة</a>
+                <a href="/contact/" class="text-black hover:text-secondary transition-colors font-medium">تواصل معنا</a>
             </div>
+            
             <div class="flex items-center space-x-reverse space-x-4">
                 <div class="text-right hidden md:block">
                     <a href="tel:0548516610" class="inline-block bg-secondary text-white px-5 py-3 rounded-lg shadow-md hover:bg-secondaryDark transition-colors">
@@ -452,11 +466,13 @@
         </div>
         <div id="mobile-menu" class="lg:hidden hidden bg-white shadow-md border-t mt-4">
             <div class="flex flex-col items-center space-y-4 py-6">
-                <a href="https://topcoolac.com/" class="text-black hover:text-secondary transition-colors font-medium">الرئيسية</a>
-                <a href="https://topcoolac.com/about/" class="text-black hover:text-secondary transition-colors font-medium">من نحن</a>
-                <a href="https://topcoolac.com/services/" class="text-black hover:text-secondary transition-colors font-medium">خدماتنا</a>
-                <a href="https://topcoolac.com/contact/" class="text-black hover:text-secondary transition-colors font-medium">تواصل معنا</a>
-                <a href="#" class="text-black hover:text-secondary transition-colors font-medium">المدن</a>
+                <a href="/" class="text-black hover:text-secondary transition-colors font-medium">الرئيسية</a>
+                <a href="/about/" class="text-black hover:text-secondary transition-colors font-medium">من نحن</a>
+                <a href="/ac-cleaning-and-washing-in-jeddah/" class="text-black hover:text-secondary transition-colors font-medium">تنظيف وغسيل المكيفات</a>
+                <a href="/ac-removal-installation-jeddah/" class="text-black hover:text-secondary transition-colors font-medium font-bold text-secondary">فك وتركيب المكيفات</a>
+                <a href="/ac-maintenance-repair-jeddah/" class="text-black hover:text-secondary transition-colors font-medium">صيانة وإصلاح المكيفات</a>
+                <a href="/blog/" class="text-black hover:text-secondary transition-colors font-medium">المدونة</a>
+                <a href="/contact/" class="text-black hover:text-secondary transition-colors font-medium">تواصل معنا</a>
                 <a href="tel:0548516610" class="inline-block bg-secondary text-white px-5 py-3 rounded-lg shadow-md hover:bg-secondaryDark transition-colors">اتصل بنا</a>
             </div>
         </div>
@@ -476,6 +492,12 @@
 
     <!-- Main Content -->
     <div class="container mx-auto px-4 py-8 pt-[100px]">
+        <!-- Breadcrumbs -->
+        <nav class="flex items-center gap-2 text-sm text-gray-500 mb-6 bg-white py-2.5 px-4 rounded-full border border-gray-200/50 inline-flex shadow-sm" aria-label="Breadcrumb">
+            <a href="/" class="hover:text-secondary transition">الرئيسية</a>
+            <span>/</span>
+            <span class="text-gray-800 font-medium">فك وتركيب المكيفات بجدة</span>
+        </nav>
         <div class="flex flex-col lg:flex-row gap-8">
             <!-- Sidebar -->
             <div class="w-full lg:w-1/4">
@@ -826,12 +848,12 @@
                         روابط سريعة
                     </h3>
                     <ul class="space-y-3">
-                        <li><a href="https://topcoolac.com/" class="footer-link group"><i class="fas fa-chevron-left text-xs group-hover:translate-x-1 transition-transform"></i>الرئيسية</a></li>
-                        <li><a href="https://topcoolac.com/services/" class="footer-link group"><i class="fas fa-chevron-left text-xs group-hover:translate-x-1 transition-transform"></i>خدماتنا</a></li>
-                        <li><a href="https://topcoolac.com/about/" class="footer-link group"><i class="fas fa-chevron-left text-xs group-hover:translate-x-1 transition-transform"></i>من نحن</a></li>
-                        <li><a href="#testimonials" class="footer-link group"><i class="fas fa-chevron-left text-xs group-hover:translate-x-1 transition-transform"></i>آراء العملاء</a></li>
-                        <li><a href="#faq" class="footer-link group"><i class="fas fa-chevron-left text-xs group-hover:translate-x-1 transition-transform"></i>الأسئلة الشائعة</a></li>
-                        <li><a href="https://topcoolac.com/contact/" class="footer-link group"><i class="fas fa-chevron-left text-xs group-hover:translate-x-1 transition-transform"></i>اتصل بنا</a></li>
+                        <li><a href="/" class="footer-link group"><i class="fas fa-chevron-left text-xs group-hover:translate-x-1 transition-transform"></i>الرئيسية</a></li>
+                        <li><a href="/about/" class="footer-link group"><i class="fas fa-chevron-left text-xs group-hover:translate-x-1 transition-transform"></i>من نحن</a></li>
+                        <li><a href="/ac-removal-installation-jeddah/" class="footer-link group"><i class="fas fa-chevron-left text-xs group-hover:translate-x-1 transition-transform"></i>فك وتركيب</a></li>
+                        <li><a href="/ac-maintenance-repair-jeddah/" class="footer-link group"><i class="fas fa-chevron-left text-xs group-hover:translate-x-1 transition-transform"></i>صيانة وإصلاح</a></li>
+                        <li><a href="/blog/" class="footer-link group"><i class="fas fa-chevron-left text-xs group-hover:translate-x-1 transition-transform"></i>المدونة</a></li>
+                        <li><a href="/contact/" class="footer-link group"><i class="fas fa-chevron-left text-xs group-hover:translate-x-1 transition-transform"></i>اتصل بنا</a></li>
                     </ul>
                 </div>
 
@@ -842,14 +864,12 @@
                         خدماتنا
                     </h3>
                     <ul class="space-y-3">
-                        <li><a href="#" class="footer-link group"><i class="fas fa-tools text-xs group-hover:scale-110 transition-transform"></i>فك وتركيب المكيفات</a></li>
-                        <li><a href="#" class="footer-link group"><i class="fas fa-truck text-xs group-hover:scale-110 transition-transform"></i>نقل المكيفات</a></li>
-                        <li><a href="#" class="footer-link group"><i class="fas fa-gas-pump text-xs group-hover:scale-110 transition-transform"></i>شحن فريون</a></li>
-                        <li><a href="#" class="footer-link group"><i class="fas fa-wind text-xs group-hover:scale-110 transition-transform"></i>تنظيف مكيفات</a></li>
-                        <li><a href="#" class="footer-link group"><i class="fas fa-spray-can text-xs group-hover:scale-110 transition-transform"></i>تعقيم المكيفات</a></li>
-                        <li><a href="#" class="footer-link group"><i class="fas fa-clipboard-check text-xs group-hover:scale-110 transition-transform"></i>فحص جودة التبريد</a></li>
+                        <li><a href="/ac-removal-installation-jeddah/" class="footer-link group"><i class="fas fa-tools text-xs group-hover:scale-110 transition-transform"></i>فك وتركيب المكيفات</a></li>
+                        <li><a href="/ac-removal-installation-jeddah/" class="footer-link group"><i class="fas fa-truck text-xs group-hover:scale-110 transition-transform"></i>نقل المكيفات</a></li>
+                        <li><a href="/ac-maintenance-repair-jeddah/" class="footer-link group"><i class="fas fa-gas-pump text-xs group-hover:scale-110 transition-transform"></i>شحن فريون</a></li>
+                        <li><a href="/ac-cleaning-and-washing-in-jeddah/" class="footer-link group"><i class="fas fa-wind text-xs group-hover:scale-110 transition-transform"></i>تنظيف مكيفات</a></li>
+                        <li><a href="/ac-cleaning-and-washing-in-jeddah/#disinfection" class="footer-link group"><i class="fas fa-spray-can text-xs group-hover:scale-110 transition-transform"></i>تعقيم المكيفات</a></li>
                     </ul>
-                </div>
 
                 <!-- Contact Info -->
                 <div>
